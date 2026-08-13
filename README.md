@@ -17,7 +17,6 @@ built using HTML, CSS and Vanilla JavaScript.
 - Modular CSS
 
 ## Technologies
-
 - HTML5
 - CSS3
 - JavaScript ES6
